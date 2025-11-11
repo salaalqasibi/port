@@ -1,0 +1,27 @@
+h1{
+    font-size: 50px;
+    font-weight: 300;
+    text-shadow: 5px 5px 1px red ;text-shadow: -5px -5px -1px blue ;
+}
+h3{
+    color: blue;
+    text-shadow: 3px 3px 2px rgb(215, 12, 12);
+}
+h5{
+    font-size: 18px;
+    color: rgb(5, 97, 151);
+    text-shadow: 3px 3px 1px black;
+}
+p{
+    font-weight: 200;
+    font-size: 40px;
+    text-shadow: 4px 4px 1px purple;
+}
+body{
+    margin:0%;
+    height: 100vh;
+    background-size: contain;
+    background-image: url(sala.jpg.jpg);
+    background-repeat: no-repeat;
+    
+}
